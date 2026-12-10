@@ -1,15 +1,15 @@
-# Market movements — 2026-12-09
+# Market movements — 2026-12-10
 
 Rule: top 5 absolute percentage changes in closing price between the latest two collected run dates.
 
 ## Top moves
 | Ticker | Previous close ($) | Latest close ($) | Change |
 |---|---:|---:|---:|
-| DELL | 334.14 | 341.99 | +2.35% |
-| VRT | 174.77 | 178.85 | +2.33% |
-| MU | 678.12 | 665.15 | -1.91% |
-| NEE | 87.03 | 85.39 | -1.88% |
-| VST | 129.21 | 131.05 | +1.42% |
+| MU | 665.15 | 739.08 | +11.11% |
+| VST | 131.05 | 137.04 | +4.57% |
+| DELL | 341.99 | 354.01 | +3.51% |
+| VRT | 178.85 | 185.03 | +3.46% |
+| PWR | 621.05 | 640.31 | +3.10% |
 
 ## Appeared
 None
