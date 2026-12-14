@@ -1,4 +1,4 @@
-# Market movements — 2026-12-13
+# Market movements — 2026-12-14
 
 Rule: top 5 absolute percentage changes in closing price between the latest two collected run dates.
 
