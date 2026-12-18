@@ -1,15 +1,15 @@
-# Market movements — 2026-12-17
+# Market movements — 2026-12-18
 
 Rule: top 5 absolute percentage changes in closing price between the latest two collected run dates.
 
 ## Top moves
 | Ticker | Previous close ($) | Latest close ($) | Change |
 |---|---:|---:|---:|
-| GEV | 706.16 | 767.07 | +8.63% |
-| DELL | 298.30 | 322.70 | +8.18% |
-| MU | 743.26 | 801.79 | +7.87% |
-| VRT | 168.22 | 181.13 | +7.67% |
-| ANET | 190.48 | 204.11 | +7.16% |
+| DELL | 322.70 | 349.76 | +8.39% |
+| PWR | 606.01 | 652.51 | +7.67% |
+| ANET | 204.11 | 219.67 | +7.62% |
+| MU | 801.79 | 859.81 | +7.24% |
+| CEG | 252.00 | 268.03 | +6.36% |
 
 ## Appeared
 None
