@@ -1,15 +1,15 @@
-# Market movements — 2026-12-21
+# Market movements — 2026-12-22
 
 Rule: top 5 absolute percentage changes in closing price between the latest two collected run dates.
 
 ## Top moves
 | Ticker | Previous close ($) | Latest close ($) | Change |
 |---|---:|---:|---:|
-| ANET | 226.20 | 226.20 | +0.00% |
-| APH | 78.62 | 78.62 | +0.00% |
-| CAT | 571.11 | 571.11 | +0.00% |
-| CEG | 273.67 | 273.67 | +0.00% |
-| DELL | 354.25 | 354.25 | +0.00% |
+| VST | 139.86 | 148.90 | +6.46% |
+| CEG | 273.67 | 280.73 | +2.58% |
+| ANET | 226.20 | 230.67 | +1.98% |
+| CAT | 571.11 | 581.44 | +1.81% |
+| VRT | 191.81 | 195.08 | +1.70% |
 
 ## Appeared
 None
