@@ -1,15 +1,15 @@
-# Market movements — 2026-12-22
+# Market movements — 2026-12-23
 
 Rule: top 5 absolute percentage changes in closing price between the latest two collected run dates.
 
 ## Top moves
 | Ticker | Previous close ($) | Latest close ($) | Change |
 |---|---:|---:|---:|
-| VST | 139.86 | 148.90 | +6.46% |
-| CEG | 273.67 | 280.73 | +2.58% |
-| ANET | 226.20 | 230.67 | +1.98% |
-| CAT | 571.11 | 581.44 | +1.81% |
-| VRT | 191.81 | 195.08 | +1.70% |
+| VRT | 195.08 | 181.71 | -6.85% |
+| FIX | 1217.41 | 1173.11 | -3.64% |
+| GLW | 110.73 | 106.99 | -3.38% |
+| MU | 800.00 | 773.91 | -3.26% |
+| GEV | 822.17 | 799.20 | -2.79% |
 
 ## Appeared
 None
